@@ -19,6 +19,7 @@ import PriceOverrides from './pages/PriceOverrides'
 import Clarity from './pages/Clarity'
 import HumanitieesProducts from './pages/HumanitieesProducts'
 import HumanitieesCustomers from './pages/HumanitieesCustomers'
+import Bundles from './pages/Bundles'
 
 import { useState, useEffect } from 'react'
 import Login from './pages/Login'
@@ -90,6 +91,7 @@ function App() {
           <Route path="/brands" element={<Brands />} />
           <Route path="/featured" element={<FeaturedProducts />} />
           <Route path="/featured-products" element={<FeaturedProductsManage />} />
+          <Route path="/bundles" element={<Bundles />} />
           <Route path="/customization" element={<CustomizationConfig />} />
           <Route path="/orders" element={<Orders />} />
           <Route path="/orders/:orderId" element={<Orders />} />

@@ -157,7 +157,8 @@ const Layout = ({ children, onLogout }) => {
             { name: 'Catalog Curator', path: '/featured' },
             { name: 'Home Highlights', path: '/featured-products' },
           ]
-        }
+        },
+        { name: 'Bundles', path: '/bundles', icon: Layers },
       ]
     },
     {
